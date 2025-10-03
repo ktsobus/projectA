@@ -1,0 +1,28 @@
+@import url('assets/stylesheets/synonym.css');
+@import url('assets/stylesheets/amulya.css');
+@import 'tailwindcss';
+
+@theme {
+  --color-main-bg: #121212;
+  --color-primary-text: #e0e0e0;
+  --color-secondary-text: #b0b0b0;
+  --color-accent: #888888;
+  --color-dividers: #444444;
+}
+
+:root {
+  background-color: var(--color-main-bg);
+  font-family: Amulya-Regular;
+  color: var(--color-primary-text);
+}
+
+h1,
+h2,
+h3 {
+  font-family: Synonym-Bold;
+}
+
+p {
+  font-family: Amulya-Regular;
+  color: var(--color-secondary-text);
+}
